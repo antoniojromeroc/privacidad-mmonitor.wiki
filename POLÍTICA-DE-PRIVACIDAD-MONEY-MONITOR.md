@@ -24,7 +24,7 @@ Nuestro sitio web o aplicación pudiera contener enlaces a otros sitios que pudi
 
 ## Control de su información personal
 
-En cualquier momento usted puede restringir la recopilación o el uso de la información personal que es proporcionada a nuestro sitio web o aplicación.  Cada vez que se le solicite rellenar un formulario, como el de alta de usuario, puede marcar o desmarcar la opción de recibir información por correo electrónico.  En caso de que haya marcado la opción de recibir nuestro boletín o publicidad usted puede cancelarla en cualquier momento.
+En cualquier momento usted puede restringir la recopilación o el uso de la información personal que es proporcionada a nuestro sitio web o aplicación.  Cada vez que se le solicite rellenar un formulario, como el de alta de usuario, puede marcar o desmarcar la opción de recibir información por correo electrónico.  En caso de que haya marcado la opción de recibir nuestro boletín o publicidad usted puede cancelarla en cualquier momento. Igualmente puede eliminar su cuenta accediendo a la sección "Mi Cuenta" y seleccionar "Eliminar cuenta".
 
 Esta compañía no venderá, cederá ni distribuirá la información personal que es recopilada sin su consentimiento, salvo que sea requerido por un juez con una orden judicial.
 
